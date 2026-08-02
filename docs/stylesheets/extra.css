@@ -1,0 +1,12 @@
+:root {
+  --md-primary-fg-color: #5b4bdb;
+  --md-primary-fg-color--light: #8478e6;
+  --md-primary-fg-color--dark: #3d2da8;
+  --md-accent-fg-color: #e14d7b;
+}
+
+.md-typeset h1 { letter-spacing: -0.025em; }
+.md-typeset h2 { margin-top: 2em; }
+.md-typeset code { border-radius: 0.25rem; }
+.md-typeset table:not([class]) { font-size: 0.86rem; }
+.md-typeset .admonition { border-radius: 0.45rem; }
