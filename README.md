@@ -2,7 +2,7 @@
 
 > 以本地 `opencode-dev` 源码快照为对象，参考 `dg-ai-notes` 对 Pi-Agent 的“概念 → 源码 → 设计取舍”方式，拆解 OpenCode 的运行时、Session V2、上下文工程、工具系统、Provider、HTTP API、事件回放和多端 UI。
 
-在线阅读：<https://hanqing.github.io/opencode-dev-notes/>
+在线阅读：<https://axecode.github.io/opencode-dev-notes/>
 
 ## 文档定位
 
